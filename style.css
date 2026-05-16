@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+}
+
+.watch {
+  width: 300px;
+  height: 300px;
+  border: 8px solid #333;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+}
+
+.num {
+  position: absolute;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.top {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.right {
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.bottom {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.left {
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.mark {
+  width: 4px;
+  height: 15px;
+  background: #333;
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform-origin: 50% 145px;
+}
+
+.mark1 {
+  transform: translateX(-50%) rotate(0deg);
+}
+
+.mark2 {
+  transform: translateX(-50%) rotate(30deg);
+}
+
+.mark3 {
+  transform: translateX(-50%) rotate(60deg);
+}
+
+.mark4 {
+  transform: translateX(-50%) rotate(90deg);
+}
+
+.mark5 {
+  transform: translateX(-50%) rotate(120deg);
+}
+
+.mark6 {
+  transform: translateX(-50%) rotate(150deg);
+}
+
+.mark7 {
+  transform: translateX(-50%) rotate(180deg);
+}
+
+.mark8 {
+  transform: translateX(-50%) rotate(210deg);
+}
+
+.mark9 {
+  transform: translateX(-50%) rotate(240deg);
+}
+
+.mark10 {
+  transform: translateX(-50%) rotate(270deg);
+}
+
+.mark11 {
+  transform: translateX(-50%) rotate(300deg);
+}
+
+.mark12 {
+  transform: translateX(-50%) rotate(330deg);
+}
+
+.line {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: bottom center;
+  border-radius: 10px;
+}
+
+.h {
+  width: 6px;
+  height: 70px;
+  background: #333;
+  animation: spin 43200s linear infinite;
+}
+
+.m {
+  width: 4px;
+  height: 100px;
+  background: #666;
+  animation: spin 3600s linear infinite;
+}
+
+.s {
+  width: 2px;
+  height: 120px;
+  background: red;
+  animation: eman 60s steps(60) infinite;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  background: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+@keyframes eman {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
